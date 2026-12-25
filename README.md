@@ -1,3 +1,5 @@
+> **Archived:** This repository is no longer maintained and has been archived. It is kept read-only for reference.
+
 # metalsmith-less
 
 [![Build Status](https://travis-ci.org/christophercliff/metalsmith-less.png?branch=master)](https://travis-ci.org/christophercliff/metalsmith-less)
